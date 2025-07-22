@@ -1,0 +1,16 @@
+<%= {
+  type: :function,
+  function: {
+    name: action_name,
+    description: "Parses an invoice from a given URL",
+    parameters: {
+      type: :object,
+      properties: {
+        param_name: {
+          type: :string,
+          description: "The param_description"
+        }
+      }
+    }
+  }
+}.to_json.html_safe %>

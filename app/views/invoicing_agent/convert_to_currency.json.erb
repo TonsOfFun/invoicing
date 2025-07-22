@@ -1,0 +1,24 @@
+<%= {
+  type: :function,
+  function: {
+    name: action_name,
+    description: "Converts an amount from one currency to another",
+    parameters: {
+      type: :object,
+      properties: {
+        from_currency: {
+          type: :string,
+          description: "The currency to convert from"
+        },
+        to_currency: {
+          type: :string,
+          description: "The currency to convert to"
+        },
+        amount: {
+          type: :number,
+          description: "The amount to convert"
+        }
+      }
+    }
+  }
+}.to_json.html_safe %>
