@@ -64,4 +64,4 @@ end
 
 gem "activeagent", "~> 0.4.3"
 
-gem "ruby-openai", "~> 8.1"
+gem "ruby-openai", "~> 8.2"
